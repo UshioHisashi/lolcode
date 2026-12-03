@@ -1,20 +1,20 @@
 HAI 1.2
     I HAS A petiscos ITZ 0
+    I HAS A numero_atual ITZ 0
 
     VISIBLE "QUANTOS PETISCOS VOCE VAI DAR PRO GATO?"
     GIMMEH petiscos
     
-    BTW Converte o texto digitado para numero inteiro
     petiscos R MAEK petiscos A NUMBR
 
-    BTW Verifica se o usuario digitou algo maior que zero
-    BOTH SAEM OF petiscos AN BIGGR OF petiscos AN 0
+    DIFFRINT petiscos AN 0
     O RLY?
         YA RLY
             VISIBLE "EBAA! COMENDO..."
             
-            IM IN YR loop UPPIN YR contador TIL BOTH SAEM OF contador AN petiscos
-                VISIBLE "NHAC! PETISCO NUMERO: " AN SUM OF contador AN 1
+            IM IN YR loop UPPIN YR contador TIL BOTH SAEM contador AN petiscos
+                numero_atual R SUM OF contador AN 1
+                VISIBLE "NHAC! PETISCO NUMERO: " numero_atual
             IM OUTTA YR loop
             
             VISIBLE "BUCHO CHEIO! PURRRRR..."
